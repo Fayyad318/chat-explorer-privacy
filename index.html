@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="سياسة الخصوصية لتطبيق Chat Explorer. Privacy Policy for Chat Explorer.">
+  <meta name="theme-color" content="#111827">
+  <title>سياسة الخصوصية | Chat Explorer</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b1020;
+      --panel: #121a2b;
+      --panel2: #182338;
+      --text: #e8edf7;
+      --muted: #aab6ca;
+      --line: #29364d;
+      --accent: #83b7ff;
+      --accent2: #c4ddff;
+      --link: #91c4ff;
+      --shadow: 0 18px 55px rgba(0,0,0,.28);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(ellipse at 15% 0%, rgba(69,116,180,.16), transparent 42%),
+        radial-gradient(ellipse at 100% 10%, rgba(89,112,165,.12), transparent 38%),
+        var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
+      line-height: 1.9;
+    }
+    a { color: var(--link); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .shell { width: min(980px, calc(100% - 32px)); margin: 0 auto; }
+    header { padding: 42px 0 24px; }
+    .topline {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 18px; flex-wrap: wrap;
+    }
+    .brand { display: flex; align-items: center; gap: 13px; }
+    .mark {
+      width: 46px; height: 46px; border-radius: 14px;
+      display: grid; place-items: center;
+      background: linear-gradient(145deg, #294b78, #17263e);
+      border: 1px solid #45658e; color: #eaf3ff;
+      font-weight: 800; font-size: 19px; letter-spacing: -.05em;
+    }
+    .brand-name { font-size: 18px; font-weight: 750; letter-spacing: .01em; }
+    .brand-sub { color: var(--muted); font-size: 12px; margin-top: -3px; }
+    .lang-switch {
+      display: inline-flex; gap: 4px; padding: 4px;
+      background: var(--panel); border: 1px solid var(--line);
+      border-radius: 999px;
+    }
+    .lang-switch button {
+      border: 0; border-radius: 999px; padding: 8px 16px;
+      color: var(--muted); background: transparent; cursor: pointer;
+      font: inherit; font-size: 13px; font-weight: 700;
+    }
+    .lang-switch button[aria-pressed="true"] {
+      color: #0c1728; background: #b9d8ff;
+    }
+    .hero {
+      margin-top: 35px; padding: 30px;
+      border: 1px solid var(--line); border-radius: 22px;
+      background: linear-gradient(145deg, rgba(26,40,63,.96), rgba(17,26,43,.96));
+      box-shadow: var(--shadow);
+    }
+    .eyebrow {
+      color: var(--accent); font-size: 12px; font-weight: 800;
+      letter-spacing: .12em; text-transform: uppercase;
+    }
+    h1 { margin: 7px 0 4px; font-size: clamp(27px, 5vw, 39px); line-height: 1.35; }
+    .effective { color: var(--muted); font-size: 14px; }
+    .intro { color: #d4deed; max-width: 760px; margin: 18px 0 0; }
+    main { padding: 0 0 58px; }
+    .content {
+      margin-top: 20px; padding: 30px;
+      border: 1px solid var(--line); border-radius: 22px;
+      background: rgba(18,26,43,.92);
+    }
+    .policy-section { padding: 0 0 21px; margin: 0 0 21px; border-bottom: 1px solid var(--line); }
+    .policy-section:last-child { border-bottom: 0; padding-bottom: 0; margin-bottom: 0; }
+    h2 { font-size: 19px; line-height: 1.5; margin: 0 0 9px; color: #eff5ff; }
+    p { margin: 7px 0 11px; }
+    ul { margin: 8px 0 12px; padding-inline-start: 24px; }
+    li { padding: 2px 0; }
+    .note {
+      background: var(--panel2); border: 1px solid #334765;
+      border-inline-start: 3px solid var(--accent);
+      padding: 14px 17px; border-radius: 12px; margin: 14px 0;
+    }
+    .contact {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 10px 15px; border-radius: 11px;
+      background: #1b304d; border: 1px solid #3a587e;
+      font-weight: 700;
+    }
+    footer { color: var(--muted); text-align: center; padding: 0 0 34px; font-size: 12px; }
+    [hidden] { display: none !important; }
+    body[dir="ltr"] { font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif; }
+    body[dir="ltr"] .eyebrow { letter-spacing: .13em; }
+    @media (max-width: 600px) {
+      header { padding-top: 25px; }
+      .hero, .content { padding: 21px; border-radius: 17px; }
+      .topline { align-items: flex-start; }
+      .lang-switch { width: 100%; justify-content: center; }
+      .lang-switch button { flex: 1; }
+    }
+  </style>
+</head>
+<body dir="rtl">
+  <div class="shell">
+    <header>
+      <div class="topline">
+        <div class="brand" aria-label="Chat Explorer">
+          <div class="mark" aria-hidden="true">CE</div>
+          <div>
+            <div class="brand-name">Chat Explorer</div>
+            <div class="brand-sub">Privacy &amp; data practices</div>
+          </div>
+        </div>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" id="arBtn" aria-pressed="true" onclick="setLanguage('ar')">العربية</button>
+          <button type="button" id="enBtn" aria-pressed="false" onclick="setLanguage('en')">English</button>
+        </div>
+      </div>
+
+      <section class="hero" id="top">
+        <div class="eyebrow" data-ar="الخصوصية والشفافية" data-en="PRIVACY &amp; TRANSPARENCY">الخصوصية والشفافية</div>
+        <div id="heroAr">
+          <h1>سياسة الخصوصية</h1>
+          <div class="effective">تطبيق Chat Explorer · تاريخ السريان: 8 ديسمبر 2026</div>
+          <p class="intro">توضح هذه السياسة كيفية تعامل Chat Explorer مع المعلومات عند استخدام التطبيق، بما في ذلك الاتصال بخدمات Telegram واستخدام خدمات الإعلانات من Start.io.</p>
+        </div>
+        <div id="heroEn" hidden>
+          <h1>Privacy Policy</h1>
+          <div class="effective">Chat Explorer · Effective date: December 8, 2026</div>
+          <p class="intro">This policy explains how Chat Explorer handles information when you use the application, including its connection to Telegram services and its use of Start.io advertising services.</p>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <article class="content" id="arabicPolicy">
+        <section class="policy-section">
+          <h2>1. معلومات عامة عن التطبيق</h2>
+          <p>Chat Explorer هو تطبيق Android يتيح للمستخدم الاتصال بحساب Telegram الخاص به واستكشاف المحادثات والمجموعات والقنوات والمعلومات التي يتيحها Telegram للحساب.</p>
+          <p>يتصل التطبيق مباشرة بخدمات Telegram باستخدام مكتبة TDLib. ولا يدير مطور التطبيق خادمًا خلفيًا (Backend Server) أو قاعدة بيانات مركزية لاستقبال بيانات المستخدمين أو تخزينها.</p>
+          <p><strong>المطور:</strong> Abdurrahman Fayyad</p>
+          <p><strong>البريد الإلكتروني:</strong> <a href="mailto:abdalrahmanfayad5@gmail.com">abdalrahmanfayad5@gmail.com</a></p>
+        </section>
+
+        <section class="policy-section">
+          <h2>2. المعلومات التي يتعامل معها التطبيق</h2>
+          <p>بحسب الوظائف المستخدمة وما يتيحه Telegram للحساب، قد يتعامل التطبيق مع:</p>
+          <ul>
+            <li>معلومات جلسة الاتصال بحساب Telegram.</li>
+            <li>بيانات المحادثات والمجموعات والقنوات التي يستطيع الحساب الوصول إليها.</li>
+            <li>أسماء المستخدمين ومعرّفاتهم والمعلومات المرتبطة بهم التي يتيحها Telegram.</li>
+            <li>الرسائل والمعلومات المرتبطة بها عند استخدام وظائف استكشاف الرسائل والبحث.</li>
+            <li>البيانات التي يختار المستخدم حفظها أو استخدامها من خلال وظائف التطبيق.</li>
+          </ul>
+          <p>يستخدم التطبيق هذه المعلومات لتنفيذ الوظائف التي يطلبها المستخدم. ولا يجمعها المطور عبر خادم مركزي خاص به.</p>
+        </section>
+
+        <section class="policy-section">
+          <h2>3. تسجيل الدخول وجلسة Telegram</h2>
+          <p>عند تسجيل الدخول، يُدخل المستخدم بيانات المصادقة المطلوبة من Telegram، مثل رقم الهاتف ورمز التحقق. وقد يُطلب منه إدخال كلمة مرور التحقق بخطوتين أو إكمال خطوة تحقق إضافية إذا طلب Telegram ذلك.</p>
+          <p>تتم المصادقة عبر TDLib مع Telegram. ولا يرسل Chat Explorer بيانات المصادقة إلى خادم تابع للمطور.</p>
+          <p>بعد نجاح تسجيل الدخول، يحفظ التطبيق قاعدة بيانات جلسة TDLib داخل مساحة التخزين الخاصة بالتطبيق على جهاز المستخدم. وتُشفّر قاعدة البيانات باستخدام مفتاح تشفير محمي بواسطة Android Keystore على الجهاز.</p>
+          <p>لا يحتفظ التطبيق بنسخ منفصلة من رموز التحقق أو كلمات مرور التحقق بخطوتين في ملفات المشروع أو سجلات التطبيق.</p>
+          <p>عند تسجيل الخروج، يطلب التطبيق من TDLib إغلاق الجلسة، ثم يحذف قاعدة البيانات المحلية ومفتاح التشفير المرتبط بها. كما يؤدي حذف التطبيق أو مسح بياناته إلى فقدان الجلسة المحلية المحفوظة.</p>
+        </section>
+
+        <section class="policy-section">
+          <h2>4. التخزين المحلي والاتصال بخدمات Telegram</h2>
+          <p>تُحفظ قاعدة بيانات جلسة TDLib داخل مساحة التطبيق الخاصة على جهاز المستخدم، ولا تُحفظ في مجلد عام أو في خادم تابع للمطور.</p>
+          <p>لا يملك مطور Chat Explorer خادمًا يستقبل رسائل المستخدمين أو بيانات حساباتهم أو نتائج عمليات البحث، ولا توجد قاعدة بيانات مركزية تابعة له تحتوي على هذه المعلومات.</p>
+          <p>ومع ذلك، يتصل Chat Explorer بخوادم Telegram لإجراء عمليات المصادقة وطلب البيانات واسترجاع المعلومات التي يتيحها Telegram. لذلك تخضع البيانات التي يعالجها Telegram لسياسة الخصوصية الخاصة به.</p>
+          <div class="note"><strong>ملاحظة مهمة:</strong> لا تعني معالجة الجلسة محليًا أن جميع بيانات Telegram مخزنة على الهاتف فقط. فقد تحتفظ خدمة Telegram السحابية بالمحادثات والملفات على خوادمها، بحسب نوع المحادثة وسياسة Telegram.</div>
+          <p>راجع <a href="https://telegram.org/privacy" target="_blank" rel="noopener noreferrer">سياسة خصوصية Telegram</a> لمزيد من المعلومات.</p>
+        </section>
+
+        <section class="policy-section">
+          <h2>5. الأذونات</h2>
+          <p>في النسخة الحالية، لا يطلب Chat Explorer من المستخدم منح أذونات تشغيل إضافية من Android أثناء مسار الاستخدام المعتاد.</p>
+          <p>يحتاج التطبيق إلى الاتصال بالإنترنت للتواصل مع خدمات Telegram وتشغيل خدمات الإعلانات. ولا يعني عدم ظهور طلب أذونات تشغيل للمستخدم أن خدمات الأطراف الثالثة المدمجة في التطبيق لا تستطيع معالجة معلومات تقنية متاحة لها من خلال الاتصال بالشبكة أو بيئة الجهاز.</p>
+        </section>
+
+        <section class="policy-section">
+          <h2>6. الإعلانات وخدمات Start.io</h2>
+          <p>يستخدم Chat Explorer خدمة <strong>Start.io</strong> لعرض الإعلانات من خلال مكتبة SDK المدمجة داخل التطبيق.</p>
+          <p>وفقًا لسياسة Start.io وإمكانات التكامل والبيانات المتاحة، قد تعالج Start.io معلومات مثل:</p>
+          <ul>
+            <li>معرّف الإعلانات الخاص بالجهاز (Advertising ID).</li>
+            <li>عنوان بروتوكول الإنترنت (IP Address).</li>
+            <li>معلومات الجهاز ونظام التشغيل وطرازه.</li>
+            <li>معلومات الشبكة والاتصال ومزود الخدمة.</li>
+            <li>إعدادات اللغة والمنطقة الزمنية وبعض بيانات بيئة الجهاز.</li>
+            <li>معلومات تتعلق بمشاهدة الإعلانات والتفاعل معها وقياس أدائها.</li>
+            <li>معلومات الموقع التقريبية التي قد تُستنتج من عنوان IP أو بيانات الشبكة.</li>
+          </ul>
+          <p>لا يطلب Chat Explorer في نسخته الحالية إذن الوصول إلى الموقع من المستخدم. وقد تعالج Start.io معلومات تقنية أو موقعًا تقريبيًا مستنتجًا وفقًا لسياستها ومصادر البيانات المتاحة لها.</p>
+          <p><a href="https://www.start.io/policy/privacy-policy/" target="_blank" rel="noopener noreferrer">سياسة خصوصية Start.io</a></p>
+        </section>
+
+        <section class="policy-section">
+          <h2>7. مشاركة البيانات</h2>
+          <p>لا يبيع مطور Chat Explorer بيانات حسابات Telegram أو الرسائل أو معلومات المجموعات، ولا يشاركها من خلال خادم تابع له.</p>
+          <ul>
+            <li><strong>Telegram:</strong> يتصل التطبيق بخوادم Telegram مباشرة للمصادقة وطلب البيانات، وتخضع معالجة Telegram لسياسة الخصوصية الخاصة بها.</li>
+            <li><strong>Start.io:</strong> تعالج مكتبة الإعلانات المعلومات التقنية والإعلانية وفقًا لسياسة Start.io.</li>
+          </ul>
+          <p>وقد تتم معالجة المعلومات أو الإفصاح عنها أيضًا عند وجود التزام قانوني واجب التطبيق.</p>
+        </section>
+
+        <section class="policy-section">
+          <h2>8. الاحتفاظ بالبيانات وحذفها</h2>
+          <p>تظل قاعدة بيانات جلسة TDLib محفوظة محليًا على الجهاز ما دامت الجلسة قائمة، ما لم يسجل المستخدم الخروج أو يمسح بيانات التطبيق أو يلغي تثبيته.</p>
+          <p>يمكن للمستخدم حذف الجلسة المحلية من خلال تسجيل الخروج. ولا يعني حذف الجلسة المحلية أو إلغاء تثبيت Chat Explorer حذف حساب Telegram أو الرسائل أو الملفات المخزنة على خوادم Telegram؛ إذ تخضع إدارتها لإجراءات Telegram وسياساتها.</p>
+          <p>أما البيانات التي تعالجها Start.io فتخضع لمدد الاحتفاظ وإجراءات الحذف الموضحة في سياسة الخصوصية الخاصة بها.</p>
+        </section>
+
+        <section class="policy-section">
+          <h2>9. أمن المعلومات</h2>
+          <p>يستخدم التطبيق مساحة التخزين الخاصة به لحفظ قاعدة بيانات TDLib، ويُحمى مفتاح تشفير قاعدة البيانات باستخدام Android Keystore.</p>
+          <p>لا يدير المطور خادمًا مركزيًا يحتوي على بيانات حسابات المستخدمين. ومع ذلك، لا يمكن ضمان أن تكون أي وسيلة تخزين أو اتصال آمنة بصورة مطلقة. ننصح المستخدم بالمحافظة على أمان جهازه وحساب Telegram وعدم مشاركة رموز تسجيل الدخول أو رموز ربط الأجهزة مع الآخرين.</p>
+        </section>
+
+        <section class="policy-section">
+          <h2>10. خدمات وروابط الأطراف الثالثة</h2>
+          <p>قد يتعامل المستخدم مع خدمات خارجية مستقلة عن مطور التطبيق، وعلى رأسها Telegram وStart.io. ولا يتحكم مطور Chat Explorer في سياسات الخصوصية أو ممارسات معالجة البيانات الخاصة بهذه الجهات. وينبغي للمستخدم مراجعة سياساتها لفهم كيفية تعاملها مع معلوماته.</p>
+        </section>
+
+        <section class="policy-section">
+          <h2>11. التعديلات على سياسة الخصوصية</h2>
+          <p>قد يتم تحديث سياسة الخصوصية عند إضافة وظائف جديدة أو إجراء تغييرات جوهرية على طريقة عمل التطبيق أو الخدمات الخارجية المستخدمة فيه. وسيتم نشر النسخة المحدثة عبر صفحة الخصوصية العامة الخاصة بالتطبيق، مع تعديل تاريخ السريان عند الحاجة.</p>
+        </section>
+
+        <section class="policy-section">
+          <h2>12. التواصل والاستفسارات</h2>
+          <p>للاستفسارات أو الطلبات المتعلقة بسياسة الخصوصية أو ممارسات التطبيق، يمكن التواصل مع المطور عبر:</p>
+          <a class="contact" href="mailto:abdalrahmanfayad5@gmail.com">abdalrahmanfayad5@gmail.com</a>
+        </section>
+      </article>
+
+      <article class="content" id="englishPolicy" hidden>
+        <section class="policy-section">
+          <h2>1. About the Application</h2>
+          <p>Chat Explorer is an Android application that allows users to connect their own Telegram accounts and explore chats, groups, channels, and information made available to their accounts by Telegram.</p>
+          <p>The application connects directly to Telegram services using the TDLib library. The developer does not operate a backend server or a centralized database that receives or stores users' Telegram data.</p>
+          <p><strong>Developer:</strong> Abdurrahman Fayyad</p>
+          <p><strong>Email:</strong> <a href="mailto:abdalrahmanfayad5@gmail.com">abdalrahmanfayad5@gmail.com</a></p>
+        </section>
+
+        <section class="policy-section">
+          <h2>2. Information Handled by the Application</h2>
+          <p>Depending on the features used and the information Telegram makes available to the user's account, the application may handle:</p>
+          <ul>
+            <li>Telegram session and connection information.</li>
+            <li>Information about chats, groups, and channels accessible to the account.</li>
+            <li>Usernames, user identifiers, and related information made available by Telegram.</li>
+            <li>Messages and related information when using message exploration and search features.</li>
+            <li>Information that users choose to save or use through the application's features.</li>
+          </ul>
+          <p>The application uses this information to provide the functions requested by the user. The developer does not collect this information through a centralized server.</p>
+        </section>
+
+        <section class="policy-section">
+          <h2>3. Telegram Login and Session</h2>
+          <p>During login, users enter the authentication information requested by Telegram, such as their phone number and verification code. Telegram may also require a two-step verification password or an additional verification step.</p>
+          <p>Authentication is handled through TDLib with Telegram. Chat Explorer does not send authentication information to a server operated by the developer.</p>
+          <p>After successful authentication, the application stores the TDLib session database in the application's private storage area on the user's device. The database is encrypted using an encryption key protected by Android Keystore on the device.</p>
+          <p>The application does not retain separate copies of verification codes or two-step verification passwords in project files or application logs.</p>
+          <p>When a user logs out, the application requests TDLib to close the session and then deletes the local database and its associated encryption key. Uninstalling the application or clearing its app data also removes the locally stored session.</p>
+        </section>
+
+        <section class="policy-section">
+          <h2>4. Local Storage and Telegram Connections</h2>
+          <p>The TDLib session database is stored in the application's private storage area on the user's device. It is not stored in a public folder or on a server operated by the developer.</p>
+          <p>The developer of Chat Explorer does not operate a server that receives users' messages, account information, or search results. There is no developer-operated centralized database containing this information.</p>
+          <p>However, Chat Explorer connects to Telegram's servers to authenticate users, request data, and retrieve information made available by Telegram. Information processed by Telegram is therefore subject to Telegram's own Privacy Policy.</p>
+          <div class="note"><strong>Important:</strong> Local session storage does not mean that all Telegram data is stored only on the user's device. Telegram's cloud service may store chats and files on its servers, depending on the type of conversation and Telegram's policies.</div>
+          <p>For more information, review <a href="https://telegram.org/privacy" target="_blank" rel="noopener noreferrer">Telegram's Privacy Policy</a>.</p>
+        </section>
+
+        <section class="policy-section">
+          <h2>5. Permissions</h2>
+          <p>In the current version, Chat Explorer does not request additional Android runtime permissions from users during its normal usage flow.</p>
+          <p>The application requires an internet connection to communicate with Telegram services and operate its advertising services. The absence of runtime permission prompts does not mean that third-party services integrated into the application cannot process technical information made available through network communications or the device environment.</p>
+        </section>
+
+        <section class="policy-section">
+          <h2>6. Advertising and Start.io Services</h2>
+          <p>Chat Explorer uses <strong>Start.io</strong> to display advertisements through its integrated advertising SDK.</p>
+          <p>Depending on its Privacy Policy, the SDK integration, and the information available to it, Start.io may process information such as:</p>
+          <ul>
+            <li>The device's Advertising ID.</li>
+            <li>Internet Protocol (IP) address.</li>
+            <li>Device and operating system information, including device model.</li>
+            <li>Network connection and carrier information.</li>
+            <li>Language, time zone, and certain device environment settings.</li>
+            <li>Information about advertisement views, interactions, and performance measurement.</li>
+            <li>Approximate location information that may be inferred from an IP address or network information.</li>
+          </ul>
+          <p>The current version of Chat Explorer does not request location permission from users. Start.io may process technical information or approximate location inferred from available sources in accordance with its policy.</p>
+          <p><a href="https://www.start.io/policy/privacy-policy/" target="_blank" rel="noopener noreferrer">Start.io Privacy Policy</a></p>
+        </section>
+
+        <section class="policy-section">
+          <h2>7. Data Sharing</h2>
+          <p>The developer of Chat Explorer does not sell users' Telegram account data, messages, or group information, and does not share such information through a developer-operated server.</p>
+          <ul>
+            <li><strong>Telegram:</strong> The application connects directly to Telegram's servers for authentication and data requests. Telegram's processing is governed by its own Privacy Policy.</li>
+            <li><strong>Start.io:</strong> The integrated advertising SDK processes technical and advertising information according to Start.io's Privacy Policy.</li>
+          </ul>
+          <p>Information may also be processed or disclosed where required by applicable law.</p>
+        </section>
+
+        <section class="policy-section">
+          <h2>8. Data Retention and Deletion</h2>
+          <p>The TDLib session database remains stored locally on the device while the session is active, unless the user logs out, clears the application's data, or uninstalls the application.</p>
+          <p>Users can remove their local session by logging out. Deleting the local session or uninstalling Chat Explorer does not delete the user's Telegram account, messages, or files stored on Telegram's servers. Management of that information remains subject to Telegram's procedures and policies.</p>
+          <p>Information processed by Start.io is subject to the retention and deletion practices described in its own Privacy Policy.</p>
+        </section>
+
+        <section class="policy-section">
+          <h2>9. Information Security</h2>
+          <p>The application uses its private storage area to retain the TDLib database. The database encryption key is protected using Android Keystore.</p>
+          <p>The developer does not operate a centralized server containing users' account data. However, no storage or communication method can be guaranteed to be completely secure. Users are encouraged to protect their devices and Telegram accounts and never share login codes or device-linking QR codes with others.</p>
+        </section>
+
+        <section class="policy-section">
+          <h2>10. Third-Party Services and Links</h2>
+          <p>Users may interact with third-party services independent of the application developer, primarily Telegram and Start.io. The developer of Chat Explorer does not control these parties' privacy policies or data processing practices. Users should review their respective policies to understand how their information is handled.</p>
+        </section>
+
+        <section class="policy-section">
+          <h2>11. Changes to This Privacy Policy</h2>
+          <p>This Privacy Policy may be updated when new application features are introduced or when material changes are made to the application's operation or the third-party services it uses. The updated policy will be published on the application's public Privacy Policy page, with the effective date revised when necessary.</p>
+        </section>
+
+        <section class="policy-section">
+          <h2>12. Contact</h2>
+          <p>For questions or requests regarding this Privacy Policy or the application's privacy practices, please contact the developer at:</p>
+          <a class="contact" href="mailto:abdalrahmanfayad5@gmail.com">abdalrahmanfayad5@gmail.com</a>
+        </section>
+      </article>
+    </main>
+
+    <footer>
+      <span data-ar="Chat Explorer · سياسة الخصوصية" data-en="Chat Explorer · Privacy Policy">Chat Explorer · سياسة الخصوصية</span>
+    </footer>
+  </div>
+
+  <script>
+    function setLanguage(language) {
+      const isArabic = language === 'ar';
+      document.documentElement.lang = language;
+      document.documentElement.dir = isArabic ? 'rtl' : 'ltr';
+      document.body.dir = isArabic ? 'rtl' : 'ltr';
+      document.getElementById('arabicPolicy').hidden = !isArabic;
+      document.getElementById('englishPolicy').hidden = isArabic;
+      document.getElementById('heroAr').hidden = !isArabic;
+      document.getElementById('heroEn').hidden = isArabic;
+      document.getElementById('arBtn').setAttribute('aria-pressed', String(isArabic));
+      document.getElementById('enBtn').setAttribute('aria-pressed', String(!isArabic));
+      document.title = isArabic ? 'سياسة الخصوصية | Chat Explorer' : 'Privacy Policy | Chat Explorer';
+      try { history.replaceState(null, '', isArabic ? '#ar' : '#en'); } catch (_) {}
+    }
+    if (location.hash === '#en') setLanguage('en');
+  </script>
+</body>
+</html>
